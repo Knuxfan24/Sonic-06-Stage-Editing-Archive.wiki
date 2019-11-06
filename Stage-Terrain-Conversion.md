@@ -2,4 +2,5 @@
 2. Navigate to the stage's folder in the archive (usually win32/stage/xxx/y/) and use the Model/Animation Exporter to convert the XNO models to DAE (either uncheck the sky and sdw meshes or manually remove them afterwards).
 3. Copy the #base.ar.00 and #base.arl files to a folder and rename them to suit your stage name, ensure that the .ar.00 file doesn't lose the .ar part!
 4. Open HedgehogConverter in the GLVL bin folder, select all the DAE files converted from the toolkit under Source 3D model files, set the Source textures directory to the textures folder in the archive in the toolkit and set the Terrain output directory to the location of your renamed base files, followed by Packed/[name of renamed base]. Set all three scale values to 1%, then hit Convert.
-5. With any luck, the stage should convert and be openable in GLVL afterwards.
+
+With any luck, the stage should convert and be openable in GLVL afterwards.
